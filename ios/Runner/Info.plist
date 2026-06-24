@@ -25,7 +25,7 @@
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>NSCameraUsageDescription</key>
-	<string>Scan & Co utilise la caméra pour scanner les QR Codes et codes-barres</string>
+	<string>Scan &amp; Co utilise la caméra pour scanner les QR Codes et codes-barres</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>
